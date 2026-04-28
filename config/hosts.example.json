@@ -1,0 +1,45 @@
+{
+  "hosts": [
+    {
+      "name": "Google DNS",
+      "address": "8.8.8.8",
+      "ports": [
+        {"port": 80,  "service": "HTTP"},
+        {"port": 443, "service": "HTTPS"}
+      ]
+    },
+    {
+      "name": "Cloudflare DNS",
+      "address": "1.1.1.1",
+      "ports": [
+        {"port": 80,  "service": "HTTP"},
+        {"port": 443, "service": "HTTPS"},
+        {"port": 53,  "service": "DNS"}
+      ]
+    },
+    {
+      "name": "Roteador Local",
+      "address": "192.168.1.1",
+      "ports": [
+        {"port": 22,   "service": "SSH"},
+        {"port": 80,   "service": "HTTP"},
+        {"port": 3389, "service": "RDP"}
+      ]
+    },
+    {
+      "name": "Host Exemplo",
+      "address": "192.168.1.100",
+      "ports": [
+        {"port": 22,   "service": "SSH"},
+        {"port": 3389, "service": "RDP"},
+        {"port": 8080, "service": "HTTP-Alt"}
+      ]
+    }
+  ],
+  "settings": {
+    "ping_timeout": 1,
+    "port_timeout": 2,
+    "log_file": "logs/network_monitor.txt",
+    "interval_seconds": 0
+  }
+}
